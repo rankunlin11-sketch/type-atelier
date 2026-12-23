@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.pycheck.tmp
+.DS_Store
+Thumbs.db

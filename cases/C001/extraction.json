@@ -1,0 +1,50 @@
+{
+  "source_sha256": "e351da2046891f0674a4f0abcafaebccab8adf78773cf5278ba1881dbaa165ce",
+  "unit": "Unicode code points; zero-based half-open offsets in assembled source; LF newlines",
+  "extraction": "verbatim retained spans in original order; omitted spans are outside typography scope; blank lines separate excerpts",
+  "segments": [
+    {
+      "start": 4,
+      "end": 17,
+      "sha256": "6d6dbd199a3e5972ab7defe4d1ee5e0907f78392f4b9d969c55c3bf751c98862",
+      "separator_before": "\n\n"
+    },
+    {
+      "start": 28,
+      "end": 89,
+      "sha256": "3bdeab22bd00a63d1772dc75c58ce647a615f16c1ab63adc5c94d92ad4c9ccc2",
+      "separator_before": "\n\n"
+    },
+    {
+      "start": 91,
+      "end": 222,
+      "sha256": "703dc94c2e977eac6a8f47ddd528fc390859f2ad979f08a9e1239b983e2d15de",
+      "separator_before": "\n\n"
+    },
+    {
+      "start": 224,
+      "end": 347,
+      "sha256": "2f2447b8317451e0313e43cc3351a7cd20bb175d7da6c6ebe5fa334f77601d75",
+      "separator_before": "\n\n"
+    },
+    {
+      "start": 577,
+      "end": 609,
+      "sha256": "c29abaf7382a6c8c112034fde6d21d64302eb1b869ad4f06436d5abcabf80801",
+      "separator_before": "\n\n"
+    },
+    {
+      "start": 619,
+      "end": 631,
+      "sha256": "827ef84df6fe75df5c4713f9e0d85b08bdcd132eb1c52efee69fdaf1919ee53f",
+      "separator_before": ""
+    },
+    {
+      "start": 633,
+      "end": 702,
+      "sha256": "76e6b34f834c386da28c6061710a669667fd08650ebc8fc867f13cbab6ea2145",
+      "separator_before": "\n\n"
+    }
+  ],
+  "excerpt_sha256": "4496fb96abdd45e486d7a4186bc5ab9efed7466052cb929fd70242e0eb9a87a6"
+}

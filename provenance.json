@@ -1,0 +1,28 @@
+{
+  "review_files_sha256": {
+    "aesthetics.md": "17c80c2db54b74c6a63e6f4b31fe04a749d1346fb7524858efdf000d2eaa6d83",
+    "critique.md": "f518fd444333e43aaee32aa1ed487cd9710ab2bc22ba212a15acb74177a24c13",
+    "composition.md": "8dce68bc85ec80826ce920f32b47fb21195206f0655aae9d9216a64b5e6bf1e9",
+    "chinese-typography.md": "df6379dfb77a550e86ab4db7c212a97b1c72eaac1c92e7a1e977028e9e0ae895",
+    "layout.md": "ea15c0b39eb8fee570def0b07f888b70035ed9d75e2cb3d1508d632a4df10702",
+    "color-quality.md": "4be09fa589da1cf9be2c21fd81415f9a52a22030c89cbaae2e66783e6d1a6b67"
+  },
+  "images": {
+    "assets/C001.jpg": "2d8164a952c0c1fb2b1b3766339ce3292d74a256de751b0090bbdd1b6190214f",
+    "assets/C002.jpg": "cda6cf0165fb03522b74579786e4c5c3d5596cd8e15a60174f3032d9edbfb15b",
+    "assets/C003.jpg": "87daefda3d65da7d296ed23e1d5ac9346b1ae876ab00978dcd80a0655ece7c77",
+    "assets/C004.jpg": "c65675939b7ff727fcf69aea13d8e0ed67981aea90c664ebd2f3b0c658b47a86",
+    "assets/C005.jpg": "7c36d8aab00feea50b245a76be97ce90535576a6e03ac4333e15558aebfe0858",
+    "assets/C006.jpg": "c3158eb5bc7f0655c974fc33749271654b8e36b72c1e8662c11a0b0410fa5279",
+    "assets/C007.jpg": "43c10ba1025562595736a836182d4d3d60b668d14e4cd3e7beab0edda64174ce",
+    "assets/C008.jpg": "a89bde548fd70c1349e2e306554cd22fa4fc048c6669885ffc5323409c1506a4",
+    "assets/C009.jpg": "f494ddb69eb9e475f5906e16b067b3ec01e2f85eb1ac6e9ce0888feac6da3e55",
+    "assets/C010.jpg": "fc9b9b4395c8e73c8599a57afeee4f411f690a01b34ba0eef5414df02f294193",
+    "assets/C011.jpg": "c03260cd16c518bd39cb64ebb5842f0562d8fd4ea49d267676a4a9330b8a3398",
+    "assets/C013.jpg": "dbebce42d71c57607dd6e2b25a0655d1907c4facafda0c93d5409f8fdaed9284",
+    "assets/C014.jpg": "1071852451828c3a48cb0453ecf033727e30e590899a032825fdfef72afc0e9b",
+    "assets/C015.jpg": "2bd5e01dbc7602c9241948e55ff2e1a5f4e7bb26bbc28d098b9888b9f49ab4c5",
+    "assets/C016.jpg": "969d81c736ce5832b36f2efa096265167f474976794c7b7a7e70c07f7a915293",
+    "assets/C017.jpg": "0a3ca6c9a5227bfff75591d0a090bcf7750075355fd807fcba77a96c3b363dc3"
+  }
+}

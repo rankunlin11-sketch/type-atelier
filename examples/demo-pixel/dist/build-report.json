@@ -1,0 +1,587 @@
+{
+  "family": "Demo Pixel",
+  "style": "Regular",
+  "ps_name": "DemoPixel-Regular",
+  "version": "1.000",
+  "upm": 1000,
+  "ascender": 880,
+  "descender": -120,
+  "normalize": "em",
+  "glyph_count": 42,
+  "outputs": {
+    "ttf": "DemoPixel-Regular.ttf",
+    "woff": "DemoPixel-Regular.woff",
+    "woff2": "DemoPixel-Regular.woff2"
+  },
+  "warnings": [],
+  "glyphs": [
+    {
+      "char": "A",
+      "glyph": "A",
+      "file": "U+0041.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "B",
+      "glyph": "B",
+      "file": "U+0042.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "C",
+      "glyph": "C",
+      "file": "U+0043.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "D",
+      "glyph": "D",
+      "file": "U+0044.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "E",
+      "glyph": "E",
+      "file": "U+0045.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "F",
+      "glyph": "F",
+      "file": "U+0046.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "G",
+      "glyph": "G",
+      "file": "U+0047.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "H",
+      "glyph": "H",
+      "file": "U+0048.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "I",
+      "glyph": "I",
+      "file": "U+0049.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "J",
+      "glyph": "J",
+      "file": "U+004A.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "K",
+      "glyph": "K",
+      "file": "U+004B.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "L",
+      "glyph": "L",
+      "file": "U+004C.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "M",
+      "glyph": "M",
+      "file": "U+004D.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "N",
+      "glyph": "N",
+      "file": "U+004E.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "O",
+      "glyph": "O",
+      "file": "U+004F.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "P",
+      "glyph": "P",
+      "file": "U+0050.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "Q",
+      "glyph": "Q",
+      "file": "U+0051.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "R",
+      "glyph": "R",
+      "file": "U+0052.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "S",
+      "glyph": "S",
+      "file": "U+0053.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "T",
+      "glyph": "T",
+      "file": "U+0054.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "U",
+      "glyph": "U",
+      "file": "U+0055.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "V",
+      "glyph": "V",
+      "file": "U+0056.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "W",
+      "glyph": "W",
+      "file": "U+0057.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "X",
+      "glyph": "X",
+      "file": "U+0058.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "Y",
+      "glyph": "Y",
+      "file": "U+0059.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "Z",
+      "glyph": "Z",
+      "file": "U+005A.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "0",
+      "glyph": "zero",
+      "file": "U+0030.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "1",
+      "glyph": "one",
+      "file": "U+0031.png",
+      "advance": 379,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        339,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "2",
+      "glyph": "two",
+      "file": "U+0032.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "3",
+      "glyph": "three",
+      "file": "U+0033.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "4",
+      "glyph": "four",
+      "file": "U+0034.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "5",
+      "glyph": "five",
+      "file": "U+0035.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "6",
+      "glyph": "six",
+      "file": "U+0036.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "7",
+      "glyph": "seven",
+      "file": "U+0037.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "8",
+      "glyph": "eight",
+      "file": "U+0038.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "9",
+      "glyph": "nine",
+      "file": "U+0039.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": ".",
+      "glyph": "period",
+      "file": "U+002E.png",
+      "advance": 279,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        239,
+        200
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "-",
+      "glyph": "hyphen",
+      "file": "U+002D.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        301,
+        539,
+        400
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "!",
+      "glyph": "exclam",
+      "file": "U+0021.png",
+      "advance": 179,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        139,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": "?",
+      "glyph": "question",
+      "file": "U+003F.png",
+      "advance": 579,
+      "lsb": 40,
+      "bbox": [
+        40,
+        1,
+        539,
+        700
+      ],
+      "mode": "em"
+    },
+    {
+      "char": " ",
+      "glyph": "space",
+      "advance": 300,
+      "lsb": 0,
+      "bbox": null,
+      "mode": "empty"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "status": "passed",
+  "case_count": 16,
+  "image_count": 16,
+  "style_count": 11,
+  "checks_passed": 1201,
+  "demo_font_validated": true,
+  "source_verbatim_checked": false,
+  "image_generation_tested": false,
+  "font_file_generation_tested": true
+}

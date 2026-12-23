@@ -1,0 +1,177 @@
+{
+  "family": "Demo Pixel",
+  "style": "Regular",
+  "version": "1.000",
+  "designer": "type-atelier example (original 5x7 bitmap)",
+  "license": "CC0-1.0 — example asset, free to reuse",
+  "upm": 1000,
+  "ascender": 880,
+  "descender": -120,
+  "baseline": 0.88,
+  "normalize": "em",
+  "sidebearing": 40,
+  "space_advance": 300,
+  "glyph_dir": "glyphs",
+  "glyphs": [
+    {
+      "char": "A",
+      "file": "U+0041.png"
+    },
+    {
+      "char": "B",
+      "file": "U+0042.png"
+    },
+    {
+      "char": "C",
+      "file": "U+0043.png"
+    },
+    {
+      "char": "D",
+      "file": "U+0044.png"
+    },
+    {
+      "char": "E",
+      "file": "U+0045.png"
+    },
+    {
+      "char": "F",
+      "file": "U+0046.png"
+    },
+    {
+      "char": "G",
+      "file": "U+0047.png"
+    },
+    {
+      "char": "H",
+      "file": "U+0048.png"
+    },
+    {
+      "char": "I",
+      "file": "U+0049.png"
+    },
+    {
+      "char": "J",
+      "file": "U+004A.png"
+    },
+    {
+      "char": "K",
+      "file": "U+004B.png"
+    },
+    {
+      "char": "L",
+      "file": "U+004C.png"
+    },
+    {
+      "char": "M",
+      "file": "U+004D.png"
+    },
+    {
+      "char": "N",
+      "file": "U+004E.png"
+    },
+    {
+      "char": "O",
+      "file": "U+004F.png"
+    },
+    {
+      "char": "P",
+      "file": "U+0050.png"
+    },
+    {
+      "char": "Q",
+      "file": "U+0051.png"
+    },
+    {
+      "char": "R",
+      "file": "U+0052.png"
+    },
+    {
+      "char": "S",
+      "file": "U+0053.png"
+    },
+    {
+      "char": "T",
+      "file": "U+0054.png"
+    },
+    {
+      "char": "U",
+      "file": "U+0055.png"
+    },
+    {
+      "char": "V",
+      "file": "U+0056.png"
+    },
+    {
+      "char": "W",
+      "file": "U+0057.png"
+    },
+    {
+      "char": "X",
+      "file": "U+0058.png"
+    },
+    {
+      "char": "Y",
+      "file": "U+0059.png"
+    },
+    {
+      "char": "Z",
+      "file": "U+005A.png"
+    },
+    {
+      "char": "0",
+      "file": "U+0030.png"
+    },
+    {
+      "char": "1",
+      "file": "U+0031.png"
+    },
+    {
+      "char": "2",
+      "file": "U+0032.png"
+    },
+    {
+      "char": "3",
+      "file": "U+0033.png"
+    },
+    {
+      "char": "4",
+      "file": "U+0034.png"
+    },
+    {
+      "char": "5",
+      "file": "U+0035.png"
+    },
+    {
+      "char": "6",
+      "file": "U+0036.png"
+    },
+    {
+      "char": "7",
+      "file": "U+0037.png"
+    },
+    {
+      "char": "8",
+      "file": "U+0038.png"
+    },
+    {
+      "char": "9",
+      "file": "U+0039.png"
+    },
+    {
+      "char": ".",
+      "file": "U+002E.png"
+    },
+    {
+      "char": "-",
+      "file": "U+002D.png"
+    },
+    {
+      "char": "!",
+      "file": "U+0021.png"
+    },
+    {
+      "char": "?",
+      "file": "U+003F.png"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "font": "DemoPixel-Regular.ttf",
+  "ok": true,
+  "checks_passed": 10,
+  "errors": [],
+  "warnings": [],
+  "family": "Demo Pixel",
+  "style": "Regular",
+  "full_name": "Demo Pixel Regular",
+  "ps_name": "DemoPixel-Regular",
+  "units_per_em": 1000,
+  "ascender": 880,
+  "descender": -120,
+  "os2_x_height": 480,
+  "os2_cap_height": 700,
+  "glyph_count": 42,
+  "cmap_count": 41,
+  "expected_count": 41,
+  "missing": [],
+  "sample_bounds": {
+    ".notdef": [
+      40,
+      0,
+      540,
+      700
+    ],
+    "A": [
+      40,
+      1,
+      539,
+      700
+    ],
+    "B": [
+      40,
+      1,
+      539,
+      700
+    ],
+    "C": [
+      40,
+      1,
+      539,
+      700
+    ],
+    "D": [
+      40,
+      1,
+      539,
+      700
+    ],
+    "E": [
+      40,
+      1,
+      539,
+      700
+    ],
+    "F": [
+      40,
+      1,
+      539,
+      700
+    ],
+    "G": [
+      40,
+      1,
+      539,
+      700
+    ]
+  }
+}

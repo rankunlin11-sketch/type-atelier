@@ -1,0 +1,182 @@
+{
+  "version": "1.0",
+  "case_count": 16,
+  "cases": [
+    {
+      "id": "C001",
+      "title": "她晾晒的t恤随风飘荡",
+      "style": "S001-A",
+      "prompt": "cases/C001/original-prompt.md",
+      "profile": "cases/C001/visual-profile.md",
+      "audit": "cases/C001/extraction.json",
+      "image": "assets/C001.jpg",
+      "excerpt_characters": 451,
+      "excerpt_sha256": "4496fb96abdd45e486d7a4186bc5ab9efed7466052cb929fd70242e0eb9a87a6"
+    },
+    {
+      "id": "C002",
+      "title": "当时以为只是再见，后来才明白那是永别",
+      "style": "S002",
+      "prompt": "cases/C002/original-prompt.md",
+      "profile": "cases/C002/visual-profile.md",
+      "audit": "cases/C002/extraction.json",
+      "image": "assets/C002.jpg",
+      "excerpt_characters": 1913,
+      "excerpt_sha256": "2faeefd8293bcb92b6942676795edbd7b190aab08f71105a5ec2f5479afe55c7"
+    },
+    {
+      "id": "C003",
+      "title": "去海边追一场蓝色的梦",
+      "style": "S003-A",
+      "prompt": "cases/C003/original-prompt.md",
+      "profile": "cases/C003/visual-profile.md",
+      "audit": "cases/C003/extraction.json",
+      "image": "assets/C003.jpg",
+      "excerpt_characters": 993,
+      "excerpt_sha256": "8a4b067a99b26ca269d927d9fb43f75e315195dea3fd0161c8667c720e941eaa"
+    },
+    {
+      "id": "C004",
+      "title": "天聋地哑，孤独怎么会是惩罚。",
+      "style": "S001-B",
+      "prompt": "cases/C004/original-prompt.md",
+      "profile": "cases/C004/visual-profile.md",
+      "audit": "cases/C004/extraction.json",
+      "image": "assets/C004.jpg",
+      "excerpt_characters": 274,
+      "excerpt_sha256": "35590fb6f82e72ba41a072124a632bcbb2ae773d95a21a92d46ac177bb545f1c"
+    },
+    {
+      "id": "C005",
+      "title": "我听人说，思念像风一样。",
+      "style": "S001-C",
+      "prompt": "cases/C005/original-prompt.md",
+      "profile": "cases/C005/visual-profile.md",
+      "audit": "cases/C005/extraction.json",
+      "image": "assets/C005.jpg",
+      "excerpt_characters": 263,
+      "excerpt_sha256": "a118fd5f9c7024e1d871ccb89ec176b073383253f24f4013373d8f3f21f2ee72"
+    },
+    {
+      "id": "C006",
+      "title": "逢人不说人间事，便是人间无事人。",
+      "style": "S004",
+      "prompt": "cases/C006/original-prompt.md",
+      "profile": "cases/C006/visual-profile.md",
+      "audit": "cases/C006/extraction.json",
+      "image": "assets/C006.jpg",
+      "excerpt_characters": 246,
+      "excerpt_sha256": "74c911683b471eb9eefd26db97f1e5edd787d79e1d4bb918dd5e99d53e6bec8c"
+    },
+    {
+      "id": "C007",
+      "title": "我想在荒野之上写一封书信",
+      "style": "S003-B",
+      "prompt": "cases/C007/original-prompt.md",
+      "profile": "cases/C007/visual-profile.md",
+      "audit": "cases/C007/extraction.json",
+      "image": "assets/C007.jpg",
+      "excerpt_characters": 978,
+      "excerpt_sha256": "ef4349cfc71e9638f0532e49e680f83185cb10d684ea8001e1e8fecf22b2733a"
+    },
+    {
+      "id": "C008",
+      "title": "热爱，盛于四季。",
+      "style": "S005",
+      "prompt": "cases/C008/original-prompt.md",
+      "profile": "cases/C008/visual-profile.md",
+      "audit": "cases/C008/extraction.json",
+      "image": "assets/C008.jpg",
+      "excerpt_characters": 1223,
+      "excerpt_sha256": "a11940233530560ed178ff9024b25d44affd9e206e4cacc0546deeb4c66bd5e8"
+    },
+    {
+      "id": "C009",
+      "title": "春茶",
+      "style": "S006",
+      "prompt": "cases/C009/original-prompt.md",
+      "profile": "cases/C009/visual-profile.md",
+      "audit": "cases/C009/extraction.json",
+      "image": "assets/C009.jpg",
+      "excerpt_characters": 947,
+      "excerpt_sha256": "ac853689cdce0843385d48f91ba2adc6cfa37f7584741baa955736a932a58963"
+    },
+    {
+      "id": "C010",
+      "title": "风从东方来",
+      "style": "S007",
+      "prompt": "cases/C010/original-prompt.md",
+      "profile": "cases/C010/visual-profile.md",
+      "audit": "cases/C010/extraction.json",
+      "image": "assets/C010.jpg",
+      "excerpt_characters": 1155,
+      "excerpt_sha256": "5b28cbc81c6b340e5613f2f570e8d253648e50fbb9f1e057565c99e208b5d2d4"
+    },
+    {
+      "id": "C011",
+      "title": "春松边弄水，月下敲门。",
+      "style": "S001-A",
+      "prompt": "cases/C011/original-prompt.md",
+      "profile": "cases/C011/visual-profile.md",
+      "audit": "cases/C011/extraction.json",
+      "image": "assets/C011.jpg",
+      "excerpt_characters": 305,
+      "excerpt_sha256": "21d12006bea6cc8c9d5f038f9fcf931e90c76438196104395bdf7027ef8f9110"
+    },
+    {
+      "id": "C013",
+      "title": "从来如此，便对吗？",
+      "style": "S008",
+      "prompt": "cases/C013/original-prompt.md",
+      "profile": "cases/C013/visual-profile.md",
+      "audit": "cases/C013/extraction.json",
+      "image": "assets/C013.jpg",
+      "excerpt_characters": 1534,
+      "excerpt_sha256": "0b814824b032cef7ff7f8be13c464f1c0b68e65ddc65f2c25aa5cd8b0cf5875e"
+    },
+    {
+      "id": "C014",
+      "title": "爱你就像奔赴一场永恒的日落",
+      "style": "S001-C",
+      "prompt": "cases/C014/original-prompt.md",
+      "profile": "cases/C014/visual-profile.md",
+      "audit": "cases/C014/extraction.json",
+      "image": "assets/C014.jpg",
+      "excerpt_characters": 1708,
+      "excerpt_sha256": "9a8487419cb62bcc79db84d049326fa0c40959630dd0dd7caec9df50f8bc3110"
+    },
+    {
+      "id": "C015",
+      "title": "山是地质年代，极其缓慢的浪。",
+      "style": "S008",
+      "prompt": "cases/C015/original-prompt.md",
+      "profile": "cases/C015/visual-profile.md",
+      "audit": "cases/C015/extraction.json",
+      "image": "assets/C015.jpg",
+      "excerpt_characters": 322,
+      "excerpt_sha256": "a1b341c828afc52db572a71922ab0f4ffd65d121d2c0386fae5ef74ead723f2b"
+    },
+    {
+      "id": "C016",
+      "title": "我观春山意难穷。",
+      "style": "S001-A",
+      "prompt": "cases/C016/original-prompt.md",
+      "profile": "cases/C016/visual-profile.md",
+      "audit": "cases/C016/extraction.json",
+      "image": "assets/C016.jpg",
+      "excerpt_characters": 261,
+      "excerpt_sha256": "773360039e33c9e23e1e351c1f3d7e12ec940da36139ae638b593278a61401ca"
+    },
+    {
+      "id": "C017",
+      "title": "想独处就是有病吗？",
+      "style": "S001-A",
+      "prompt": "cases/C017/original-prompt.md",
+      "profile": "cases/C017/visual-profile.md",
+      "audit": "cases/C017/extraction.json",
+      "image": "assets/C017.jpg",
+      "excerpt_characters": 241,
+      "excerpt_sha256": "fbb010183b7bb74c6e3d475f10893cef68868b7448b53dcfacdd7baa34a9e2a1"
+    }
+  ]
+}
